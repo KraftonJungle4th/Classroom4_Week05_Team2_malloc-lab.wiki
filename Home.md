@@ -26,7 +26,7 @@
 * [동적 메모리 할당 (힙, sbrk/mmap, malloc, free)](https://github.com/KraftonJungle4th/Classroom4_Week05_Team2_malloc-lab/wiki/%EB%8F%99%EC%A0%81-%EB%A9%94%EB%AA%A8%EB%A6%AC-%ED%95%A0%EB%8B%B9-(%ED%9E%99,-sbrk-mmap,-malloc,-free))
 * [메모리 단편화](https://github.com/KraftonJungle4th/Classroom4_Week05_Team2_malloc-lab/wiki/%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%8B%A8%ED%8E%B8%ED%99%94)
 * [메모리 할당 정책 (first fit, next fit, best fit)](https://github.com/KraftonJungle4th/Classroom4_Week05_Team2_malloc-lab/wiki/%EB%A9%94%EB%AA%A8%EB%A6%AC-%ED%95%A0%EB%8B%B9-%EC%A0%95%EC%B1%85-(first-fit,-next-fit,-best-fit))
-* implicit free list, explicit free list
+* [implicit free list, explicit free list](https://github.com/KraftonJungle4th/Classroom4_Week05_Team2_malloc-lab/wiki/implicit-free-list,-explicit-free-list)
 * demand-zero memory
 * 시스템 콜
 * DMA
