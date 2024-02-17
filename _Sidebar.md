@@ -17,4 +17,4 @@
   * DMA
   * 이더넷
 * 구현 관련 자료
-  * 성능 분석 방법
+  * [성능 분석 방법](https://github.com/KraftonJungle4th/Classroom4_Week05_Team2_malloc-lab/wiki/%EC%84%B1%EB%8A%A5-%EB%B6%84%EC%84%9D-%EB%B0%A9%EB%B2%95)
