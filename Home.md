@@ -41,7 +41,7 @@
 
 ### [9장: 가상 메모리](https://jungle-compass.krafton.com/mod/page/view.php?id=1854)
 
-- 9.1 물리 및 가상 주소 방식
+- [9.1 물리 및 가상 주소 방식](https://github.com/KraftonJungle4th/Classroom4_Week05_Team2_malloc-lab/wiki/9.1-%EA%B0%80%EC%83%81%EC%A3%BC%EC%86%8C-%EB%AC%BC%EB%A6%AC%EC%A3%BC%EC%86%8C)
 - 9.2 주소 공간
 - [9.3 캐싱 도구로서의 VM](https://github.com/KraftonJungle4th/Classroom4_Week05_Team2_malloc-lab/wiki/9.3-%EC%BA%90%EC%8B%B1-%EB%8F%84%EA%B5%AC%EB%A1%9C%EC%84%9C%EC%9D%98-VM)
 - 9.4 메모리 관리를 위한 도구로서의 VM
