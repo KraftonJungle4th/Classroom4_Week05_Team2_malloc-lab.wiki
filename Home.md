@@ -32,3 +32,11 @@
 * 시스템 콜
 * DMA
 * 이더넷
+
+## 책 읽기
+
+### [6장: 메모리 계층구조](https://jungle-compass.krafton.com/mod/page/view.php?id=1852)
+
+### [8장: 예외적인 제어흐름](https://jungle-compass.krafton.com/mod/page/view.php?id=1853)
+
+### [9장: 가상 메모리](https://jungle-compass.krafton.com/mod/page/view.php?id=1854)
