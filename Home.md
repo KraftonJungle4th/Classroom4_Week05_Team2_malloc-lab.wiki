@@ -43,7 +43,7 @@
 
 - 9.1 물리 및 가상 주소 방식
 - 9.2 주소 공간
-- 9.3 캐싱 도구로서의 VM
+- [9.3 캐싱 도구로서의 VM](https://github.com/KraftonJungle4th/Classroom4_Week05_Team2_malloc-lab/wiki/9.3-%EC%BA%90%EC%8B%B1-%EB%8F%84%EA%B5%AC%EB%A1%9C%EC%84%9C%EC%9D%98-VM)
 - 9.4 메모리 관리를 위한 도구로서의 VM
 - 9.5 메모리 보호를 위한 도구로서의 VM
 - 9.6 주소의 번역
