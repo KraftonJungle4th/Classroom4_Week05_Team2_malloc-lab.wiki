@@ -45,7 +45,7 @@
 - 9.2 주소 공간
 - [9.3 캐싱 도구로서의 VM](https://github.com/KraftonJungle4th/Classroom4_Week05_Team2_malloc-lab/wiki/9.3-%EC%BA%90%EC%8B%B1-%EB%8F%84%EA%B5%AC%EB%A1%9C%EC%84%9C%EC%9D%98-VM)
 - 9.4 메모리 관리를 위한 도구로서의 VM
-- 9.5 메모리 보호를 위한 도구로서의 VM
+- [9.5 메모리 보호를 위한 도구로서의 VM](https://github.com/KraftonJungle4th/Classroom4_Week05_Team2_malloc-lab/wiki/9.5-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%B3%B4%ED%98%B8%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%8F%84%EA%B5%AC%EB%A1%9C%EC%84%9C%EC%9D%98-VM)
 - 9.6 주소의 번역
 - 9.7 사례 연구: 인텔 코어 i7/리눅스 메모리 시스템
 - 9.8 메모리 매핑
