@@ -1,4 +1,4 @@
-아래는 [카네기멜론 컴공 수업 강의](https://scs.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=3efacbed-aa6d-4d18-b354-24cdc453e1e8)를 슬쩍 듣고 정리한 내용입니다.
+> 아래는 [카네기멜론 컴공 수업 강의](https://scs.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=3efacbed-aa6d-4d18-b354-24cdc453e1e8)를 슬쩍 듣고 정리한 내용입니다.
 
 - **Explicit free list**
     - 전체 heap 메모리에서
@@ -53,13 +53,13 @@
                 remove free block 함수
                 - 그것과 Coalescing의 기민한 결합!
     
-    ![Screenshot 2024-02-19 at 01.34.55.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/5261a9e7-e5b9-4e71-b383-63b7ad738cb5/90b12a8a-c5a8-4cd4-b3cc-83f5e40e2f8e/Screenshot_2024-02-19_at_01.34.55.png)
+    ![case1](https://www.notion.so/image/https%3A%2F%2Fprod-files-secure.s3.us-west-2.amazonaws.com%2F5261a9e7-e5b9-4e71-b383-63b7ad738cb5%2F90b12a8a-c5a8-4cd4-b3cc-83f5e40e2f8e%2FScreenshot_2024-02-19_at_01.34.55.png?table=block&id=0344bdbe-ff39-4cbf-8fab-384f0f306caf&spaceId=5261a9e7-e5b9-4e71-b383-63b7ad738cb5&width=2000&userId=89646be7-c392-4238-8784-8d69a180851e&cache=v2)
     
-    ![Screenshot 2024-02-19 at 01.41.19.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/5261a9e7-e5b9-4e71-b383-63b7ad738cb5/e1238495-3103-45c8-9961-90c4b7b94c36/Screenshot_2024-02-19_at_01.41.19.png)
+    ![case2](https://www.notion.so/image/https%3A%2F%2Fprod-files-secure.s3.us-west-2.amazonaws.com%2F5261a9e7-e5b9-4e71-b383-63b7ad738cb5%2Fd46c50b3-9336-4689-86b5-9bc62472e221%2FScreenshot_2024-02-19_at_01.37.04.png?table=block&id=7948568b-6455-45f8-a2ca-4fcc89255782&spaceId=5261a9e7-e5b9-4e71-b383-63b7ad738cb5&width=2000&userId=89646be7-c392-4238-8784-8d69a180851e&cache=v2)
     
-    ![Screenshot 2024-02-19 at 01.37.04.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/5261a9e7-e5b9-4e71-b383-63b7ad738cb5/d46c50b3-9336-4689-86b5-9bc62472e221/Screenshot_2024-02-19_at_01.37.04.png)
+    ![case3](https://www.notion.so/image/https%3A%2F%2Fprod-files-secure.s3.us-west-2.amazonaws.com%2F5261a9e7-e5b9-4e71-b383-63b7ad738cb5%2Fe1238495-3103-45c8-9961-90c4b7b94c36%2FScreenshot_2024-02-19_at_01.41.19.png?table=block&id=b9134667-3d4d-414c-bb77-67ca72147429&spaceId=5261a9e7-e5b9-4e71-b383-63b7ad738cb5&width=2000&userId=89646be7-c392-4238-8784-8d69a180851e&cache=v2)
     
-    ![Screenshot 2024-02-19 at 01.42.55.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/5261a9e7-e5b9-4e71-b383-63b7ad738cb5/346b973c-77c8-43aa-8919-01f5c4a02f88/Screenshot_2024-02-19_at_01.42.55.png)
+    ![case4](https://www.notion.so/image/https%3A%2F%2Fprod-files-secure.s3.us-west-2.amazonaws.com%2F5261a9e7-e5b9-4e71-b383-63b7ad738cb5%2F346b973c-77c8-43aa-8919-01f5c4a02f88%2FScreenshot_2024-02-19_at_01.42.55.png?table=block&id=9ecfa9dc-8ebc-456d-8003-2d01aee065fb&spaceId=5261a9e7-e5b9-4e71-b383-63b7ad738cb5&width=2000&userId=89646be7-c392-4238-8784-8d69a180851e&cache=v2)
     
 - **Segregate free list**
     - 전체 heap 메모리에서
