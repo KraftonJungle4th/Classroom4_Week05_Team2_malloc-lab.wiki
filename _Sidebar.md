@@ -9,7 +9,7 @@
 
 ### [성능 분석 방법](https://github.com/KraftonJungle4th/Classroom4_Week05_Team2_malloc-lab/wiki/%EC%84%B1%EB%8A%A5-%EB%B6%84%EC%84%9D-%EB%B0%A9%EB%B2%95)
 
-### [Explicit & Segregated Free List]()
+### [Explicit & Segregated Free List](https://github.com/KraftonJungle4th/Classroom4_Week05_Team2_malloc-lab/wiki/Explicit-&-Segregated-free-list-%EB%B0%A9%EB%B2%95%EB%A1%A0-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0)
 
 ## 공부 키워드 - 주차별
 
