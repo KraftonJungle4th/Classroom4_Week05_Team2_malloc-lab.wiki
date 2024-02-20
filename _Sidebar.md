@@ -1,6 +1,10 @@
 * [Home](https://github.com/KraftonJungle4th/Classroom4_Week05_Team2_malloc-lab/wiki)
   * [malloclab_과제설명](https://github.com/KraftonJungle4th/Classroom4_Week05_Team2_malloc-lab/wiki/malloclab_%EA%B3%BC%EC%A0%9C%EC%84%A4%EB%AA%85)
+
+* 구현 관련 자료
   * [동적 할당기 구현시 고려할 점(데이터 탐색 속도 증대, 메모리 최대 활용)](https://github.com/KraftonJungle4th/Classroom4_Week05_Team2_malloc-lab/wiki/%EB%8F%99%EC%A0%81-%ED%95%A0%EB%8B%B9%EA%B8%B0-%EA%B5%AC%ED%98%84%EC%8B%9C-%EA%B3%A0%EB%A0%A4%ED%95%A0-%EC%A0%90(%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%83%90%EC%83%89-%EC%86%8D%EB%8F%84-%EC%A6%9D%EB%8C%80,-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EC%B5%9C%EB%8C%80-%ED%99%9C%EC%9A%A9))
+  * [성능 분석 방법](https://github.com/KraftonJungle4th/Classroom4_Week05_Team2_malloc-lab/wiki/%EC%84%B1%EB%8A%A5-%EB%B6%84%EC%84%9D-%EB%B0%A9%EB%B2%95)
+
 * 공부 키워드 - 주차별
   * 시스템 콜
   * 데이터 세그먼트
@@ -16,5 +20,3 @@
   * 시스템 콜
   * DMA
   * 이더넷
-* 구현 관련 자료
-  * [성능 분석 방법](https://github.com/KraftonJungle4th/Classroom4_Week05_Team2_malloc-lab/wiki/%EC%84%B1%EB%8A%A5-%EB%B6%84%EC%84%9D-%EB%B0%A9%EB%B2%95)
