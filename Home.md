@@ -61,3 +61,4 @@
 
 - [2015 Fall: 15-213 Introduction to Computer Systems (Carnegie Mellon University)](https://scs.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx#folderID=%22b96d90ae-9871-4fae-91e2-b1627b43e25e%22&view=2&sortColumn=10&sortAscending=true&page=0&maxResults=50)
 - Computer_Systems_A_Programmers_Perspective_3rd
+- [백강민의 CS:APP 9장](https://erin-loft.tistory.com/148)
