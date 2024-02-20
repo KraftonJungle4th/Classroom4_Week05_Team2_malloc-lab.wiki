@@ -4,7 +4,6 @@
 이 위키는 정글 커리큘럼의 5주차에 진행되는 학습 내용을 저희 조의 코어타임 회의 시간 동안 발언된 내용을 요약하여 기술합니다.
 
 # 목차
-이 위키에는 다음 페이지가 포함됩니다:
 
 ## 들어가며
 
@@ -53,3 +52,8 @@
 - 9.10 가비지 컬렉션
 - 9.11 C 프로그램에서의 공통된 메모리 관련 버그
 - 9.12 요약
+
+# 참고 자료
+
+- [2015 Fall: 15-213 Introduction to Computer Systems (Carnegie Mellon University)](https://scs.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx#folderID=%22b96d90ae-9871-4fae-91e2-b1627b43e25e%22&view=2&sortColumn=10&sortAscending=true&page=0&maxResults=50)
+- Computer_Systems_A_Programmers_Perspective_3rd
